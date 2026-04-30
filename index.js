@@ -75,6 +75,8 @@ Translation: <english translation>
 
     await message.reply(`🌐 **Auto Translation**\n${reply}`);
 
+console.log("API KEY LOADED:", !!process.env.OPENAI_API_KEY);
+    
   } catch (err) {
     console.error("Error:", err);
   }
